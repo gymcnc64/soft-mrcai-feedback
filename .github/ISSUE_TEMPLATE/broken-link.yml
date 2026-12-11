@@ -1,0 +1,58 @@
+name: 链接失效 / 内容有误
+description: soft.mrcai.cc 上的工具下不了、版本对不上、用法对不上
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。填得越具体，修得越快。不确定的项可以写「不清楚」，别留空。
+  - type: input
+    id: tool
+    attributes:
+      label: 工具名
+      placeholder: 例：Upscayl
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 网站页面地址
+      description: 浏览器地址栏里的 soft.mrcai.cc 链接，方便我定位到具体那一篇
+      placeholder: https://soft.mrcai.cc/tool/upscayl-ai-upscaler.html
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 夸克链接失效 / 提示分享已取消
+        - 版本与页面写的不一致
+        - 用法步骤对不上（菜单名、按钮名不一样）
+        - 页面本身打不开或显示错乱
+        - 收录内容不合适（破解 / 激活器 / 改包）
+        - 想推荐一个新工具
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体现象
+      description: 复现路径，或截图里的报错原文
+      placeholder: 点「夸克下载」后提示「该分享已被取消」，时间 2026-12-11 10:20 左右
+    validations:
+      required: true
+  - type: input
+    id: expect
+    attributes:
+      label: 你期望的结果（可选）
+      placeholder: 换个可用链接 / 更新到 2.11.0 版本
+    validations:
+      required: false
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: 确认
+      options:
+        - label: 我不是在要破解版或序列号
+          required: true
